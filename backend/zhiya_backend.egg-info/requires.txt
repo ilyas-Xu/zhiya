@@ -1,0 +1,13 @@
+alembic<2.0,>=1.14
+fastapi<1.0,>=0.115
+python-multipart<1.0,>=0.0.9
+uvicorn[standard]<1.0,>=0.30
+pydantic-settings<3.0,>=2.4
+sqlalchemy<3.0,>=2.0
+httpx<1.0,>=0.27
+pypdf<5.0,>=4.3
+python-docx<2.0,>=1.1
+
+[dev]
+pytest<9.0,>=8.3
+ruff<1.0,>=0.6
